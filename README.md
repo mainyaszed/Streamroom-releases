@@ -4,8 +4,12 @@ Watch the same video at the same second, each from your own PC. The file goes fr
 in its original quality. After that, watching together sends only play, pause and jumps: almost no data.
 Windows 10 / 11.
 
-- **Private rooms.** Create one and give your friends its code.
-- **The host has the remote:** play, pause, jump and speed, for everyone at once.
+- **Private rooms.** Create one and give your friends its code. It stays until you delete it.
+- **Rooms for a whole series.** Pick one and its cover and episodes appear. Add a video to each episode, and the room remembers
+  what you've all watched and where you stopped. Uses the same addons as Stremio.
+- **A lobby** shows who is here, who has the film, who is ready, and everyone's real ping.
+- **The host has the remote** and can share it: play, pause, jump and speed, for everyone at once.
+- **Already have the file?** Use yours. It is accepted only if it is identical to the host's.
 - **Friends download ahead,** straight from the host's PC, and carry on where they stopped if they are interrupted.
 - **Careful with mobile data:** no film downloads on a network you haven't allowed.
 - Watched copies are deleted for you. The host's own files are never touched.
