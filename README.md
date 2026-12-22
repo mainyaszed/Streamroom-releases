@@ -1,6 +1,4 @@
-# Samar
-
-*Samar (سمر): staying up late in good company.*
+# Streamroom
 
 Watch the same video at the same second, each from your own PC. The file goes from the host's PC to their friends' once,
 in its original quality. After that, watching together sends only play, pause and jumps: almost no data.
@@ -18,13 +16,13 @@ Share only videos you have the right to share.
 
 ## Install
 
-1. Download **`Samar-Setup.exe`** from the [latest release](https://github.com/mainyaszed/Samar-releases/releases/latest).
-2. Double-click it. It installs for your user, without an administrator, and opens Samar.
-   To remove it: Settings → Apps → Samar.
+1. Download **`Streamroom-Setup.exe`** from the [latest release](https://github.com/mainyaszed/Streamroom-releases/releases/latest).
+2. Double-click it. It installs for your user, without an administrator, and opens Streamroom.
+   To remove it: Settings → Apps → Streamroom.
 
-Without installing: unzip `Samar-X.Y.Z.zip` and keep `samar.exe` and `libmpv-2.dll` together.
+Without installing: unzip `Streamroom-X.Y.Z.zip` and keep `streamroom.exe` and `libmpv-2.dll` together.
 
-Samar isn't signed with a paid certificate, so Windows may warn about an unknown program: **More info → Run anyway**.
+Streamroom isn't signed with a paid certificate, so Windows may warn about an unknown program: **More info → Run anyway**.
 
-The other files of a release (`update.txt`, `*.pack`) are for Samar's own updates.
-What Samar is made with, and under which licences: `licenses.txt`, next to the program.
+The other files of a release (`update.txt`, `*.pack`) are for Streamroom's own updates.
+What Streamroom is made with, and under which licences: `licenses.txt`, next to the program.
