@@ -7,10 +7,10 @@ Windows 10 / 11.
 - **Private rooms.** Create one and give your friends its code.
 - **The host has the remote:** play, pause, jump and speed, for everyone at once.
 - **Friends download ahead,** straight from the host's PC, and carry on where they stopped if they are interrupted.
-- **Careful with mobile data:** nothing downloads on a network you haven't allowed.
+- **Careful with mobile data:** no film downloads on a network you haven't allowed.
 - Watched copies are deleted for you. The host's own files are never touched.
 - Sound, subtitles and volume stay each person's own.
-- Updates itself from this page, and goes back to the version before if a new one can't run.
+- Updates itself as soon as a new version is out (about 2 MB), and goes back to the version before if a new one can't run.
 
 Share only videos you have the right to share.
 
